@@ -1,0 +1,5 @@
+name: "vaultwarden_vault"
+title: "密码库（Vaultwarden）"
+description: "Query the user's self-hosted Vaultwarden vault through the 密码库 space actions whenever a password, login, TOTP code or credential is needed, before asking the user."
+category: "Work and knowledge"
+include_in_prompt: true
